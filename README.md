@@ -55,7 +55,7 @@ RAG-Document-QA/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RAG-Document-QA.git
+git clone https://github.com/rudrashah01/RAG-Document-QA.git
 cd RAG-Document-QA
 ```
 
